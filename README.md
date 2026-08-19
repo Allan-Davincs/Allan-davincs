@@ -2,10 +2,10 @@
 
 <p align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=3776AB&width=690&lines=I+Build+Systems+That+Make+Your+Customers+Happy;Software-Developer+%7C+Systems+Architect;Designing+Production-Ready+Embeded-Systems" alt="Typing Effect" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=3776AB&width=690&lines=I+Build+Systems+That+Scale;Software-Developer+%7C+Systems+Architect" alt="Typing Effect" />
   </a>
 </p>
-I design and ship full-stack systems — from e-commerce,Ai Automatiions ,IOT , Embeded Systems and infrastructure. Production-ready software, clear architecture, reliable deployments.
+I design and ship full-stack systems — from e-commerce, AI Automations, IoT, and infrastructure.
 
 <p align="left">
   <a href="https://github.com/Allan-Davincs"><img src="https://img.shields.io/badge/GitHub-@Allan--Davincs-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
