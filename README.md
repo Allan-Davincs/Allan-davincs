@@ -22,25 +22,3 @@ I design and ship full-stack systems — from e-commerce, AI Automations, IoT, a
 
 ---
 
-## 🚀 What I Do & Learn
-
-*   **Full-Stack Web Apps:** Crafting high-performance interfaces using *Next.js, Node.js, and TypeScript*.
-*   **Backend & APIs:** Building scalable microservices in *Java (Spring Boot), Go, and Python*.
-*   **Databases & Infra:** Designing secure schemas (*MongoDB, PostgreSQL*) and containerizing with *Docker*.
-*   **Integrations:** Implementing payment gateways, SMS/email automation, and third-party APIs.
-*   **AI Automations:** Developing RAG-based intelligent systems and custom document pipelines.
-*   **Cybersecurity:** While Learning and Performing web penetration testing (WPT) and hardening system architecture.
-
----
-
-## 🤝 Connect With Me
-
-*   **GitHub:** [@Allan-Davincs](https://github.com/Allan-Davincs)
-*   **LinkedIn:** [Alan Enock](https://www.linkedin.com/in/alan-enock-02016031a)
-*   **Portfolio:** [alan-enock-v2.vercel.app](https://alan-enock-v2.vercel.app)
-
----
-
-<p align="center">
-  <i>Building systems that solve real problems. Open to projects, internships, and collaboration.</i>
-</p>
